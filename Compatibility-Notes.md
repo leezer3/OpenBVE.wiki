@@ -33,3 +33,8 @@ Returns the cant value at Car 0's location.
 **data.CurrentPitch**
 
 Returns the pitch value at Car 0's location.
+
+## Miscellaneous Changes
+The format of the controls.cfg file has changed. OpenBVE will detect this, and reset your controls assignments to default.
+
+Attempting to use a newer controls.cfg file with versions 1.4.3.0 and prior will cause OpenBVE to crash. (This is out of my control, sorry)
