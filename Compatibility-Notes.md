@@ -4,7 +4,10 @@ _Note: These commands will not work with prior versions of OpenBVE, and whilst r
 
 **Route.LoadingScreen(_FileName.png_)** 
 
-This option allows route developers to add a custom loading screen image. **_FileName.png_** should represent a .bmp, .png or .ace image, with a path relative to the routefile directory.
+This option allows route developers to add a custom loading screen image. 
+
+**_FileName.png_** should represent a .bmp, .png or .ace image, with a path relative to the routefile directory.
+
 
 **Route.DisplaySpeed(_Unit_,_ConversionFactor_)** 
 
