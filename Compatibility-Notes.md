@@ -6,6 +6,14 @@ _Note: These commands will not work with prior versions of OpenBVE, and whilst r
 
 This option allows route developers to add a custom loading screen image. **_FileName.png_** should represent a .bmp, .png or .ace image, with a path relative to the routefile directory.
 
+**Route.DisplaySpeed(_Unit_,_ConversionFactor_)** 
+
+This option allows route developers to use a custom speed in interface messages.
+
+**_Unit_** should represent the textual string for the unit you wish to display, for example **mph**
+
+**_ConversionFactor_** should represent the conversion factor between km/h and your custom unit of speed. For mph, this is **0.621371**
+
 ## Plugin Interface Changes:
 
 
