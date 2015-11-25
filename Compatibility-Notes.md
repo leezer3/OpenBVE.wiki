@@ -35,6 +35,7 @@ Returns the pitch value at Car 0's location.
 ## Animated Objects Changes:
 _Note: Formulae using these commands will not work with prior versions of OpenBVE, and will produce error messages._
 
+### Train Specific Variables:
 **CurveRadius[CarIndex]**
 
 Returns an average of the front and rear axle radii for the selected car.
