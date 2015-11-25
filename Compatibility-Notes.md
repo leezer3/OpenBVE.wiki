@@ -18,8 +18,6 @@ This option allows route developers to use a custom speed in interface messages.
 **_ConversionFactor_** should represent the conversion factor between km/h and your custom unit of speed. For mph, this is **0.621371**
 
 ## Plugin Interface Changes:
-
-
 _Note: Plugins compiled for this version of OpenBVE will not work on prior versions of OpenBVE._
 
 **data.CurrentCurveRadius**
@@ -34,7 +32,26 @@ Returns the cant value at Car 0's location.
 
 Returns the pitch value at Car 0's location.
 
-## Miscellaneous Changes
+## Animated Objects Changes:
+_Note: Formulae using these commands will not work with prior versions of OpenBVE, and will produce error messages._
+
+**CurveRadius[CarIndex]**
+
+Returns an average of the front and rear axle radii for the selected car.
+
+**FrontAxleCurveRadius[CarIndex]** 
+
+Returns the front axle curve radius for the selected car.
+
+**RearAxleCurveRadius[CarIndex]**
+
+Returns the rear axle curve radius for the selected car.
+
+**CurveCant[CarIndex]**
+
+Returns the cant value for the selected car.
+
+## Miscellaneous Changes:
 The format of the controls.cfg file has changed. OpenBVE will detect this, and reset your controls assignments to default.
 
 Attempting to use a newer controls.cfg file with versions 1.4.3.0 and prior will cause OpenBVE to crash. (This is out of my control, sorry)
