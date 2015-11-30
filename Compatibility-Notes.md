@@ -52,6 +52,16 @@ Returns the rear axle curve radius for the selected car.
 
 Returns the cant value for the selected car.
 
+### Mathematical Functions
+
+**Random[Minimum,Maximum]**
+
+Returns a new random double-precision floating point number between Minimum and Maximum.
+
+**RandomInt[Minimum,Maximum]**
+
+Returns a new random integer between Minimum and Maximum.
+
 ## Miscellaneous Changes:
 The format of the controls.cfg file has changed. OpenBVE will detect this, and reset your controls assignments to default.
 
