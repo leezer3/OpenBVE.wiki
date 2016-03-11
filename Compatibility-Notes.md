@@ -32,6 +32,12 @@ Returns the cant value at Car 0's location.
 
 Returns the pitch value at Car 0's location.
 
+**PluginManager.NetPlugin.PlaySound**
+
+This function has had a further optional parameter added- *CarIndex*
+This should be a non-negative integer, representing the car of the train which you wish to emit the sound.
+If this parameter is not set, then the sound will be emitted from the driver's car.
+
 ## Animated Objects Changes:
 _Note: Formulae using these commands will not work with prior versions of OpenBVE, and will produce error messages._
 
