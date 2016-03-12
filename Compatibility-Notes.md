@@ -58,6 +58,18 @@ Returns the rear axle curve radius for the selected car.
 
 Returns the cant value for the selected car.
 
+
+**Odometer**
+
+Returns a signed number representing the distance traveled by the current car.
+
+**Odometer[carIndex]**
+
+Returns a signed number representing the distance traveled by the selected car.
+
+*Note:*
+The odometer will reset if a car travels more than 10m in a single frame. This should only occur when jumping between stations.
+
 ### Mathematical Functions
 
 **Random[Minimum,Maximum]**
