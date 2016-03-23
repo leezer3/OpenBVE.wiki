@@ -32,6 +32,10 @@ Returns the cant value at Car 0's location.
 
 Returns the pitch value at Car 0's location.
 
+**data.CurrentCameraViewMode**
+
+Returns the current camera view mode.
+
 **PluginManager.NetPlugin.PlaySound**
 
 This function has had a further optional parameter added- *CarIndex*
