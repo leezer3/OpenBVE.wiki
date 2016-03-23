@@ -80,6 +80,12 @@ Returns a new random double-precision floating point number between Minimum and 
 
 Returns a new random integer between Minimum and Maximum.
 
+### Other Useful Functions
+
+**cameramode**
+
+This returns 0 if the camera is currently in a 2-D or 3-D cab, or 1 if in an exterior view.
+
 ## Miscellaneous Changes:
 The format of the controls.cfg file has changed. OpenBVE will detect this, and reset your controls assignments to default.
 
