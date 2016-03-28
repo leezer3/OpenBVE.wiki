@@ -1,3 +1,13 @@
+# Changes and New Features
+
+New features for developers:
+
+https://github.com/leezer3/OpenBVE/wiki/Compatibility-Notes
+
+New features for users:
+
+https://github.com/leezer3/OpenBVE/wiki/Players:-New-Functionality
+
 # Roadmap
 
 This is the current roadmap for this project.
