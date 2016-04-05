@@ -42,6 +42,12 @@ This function has had a further optional parameter added- *CarIndex*
 This should be a non-negative integer, representing the car of the train which you wish to emit the sound.
 If this parameter is not set, then the sound will be emitted from the driver's car.
 
+
+**PluginManager.NetPlugin.AddMessage**
+
+This new function allows plugin developers to print a simple textual message to the in-game display, and should be used in a similar manner to the PlaySound function:
+https://github.com/leezer3/OpenBVE/wiki/Adding-Interface-Messages:-Code-Sample
+
 ## Animated Objects Changes:
 _Note: Formulae using these commands will not work with prior versions of OpenBVE, and will produce error messages._
 
