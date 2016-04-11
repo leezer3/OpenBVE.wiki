@@ -36,6 +36,10 @@ Returns the pitch value at Car 0's location.
 
 Returns the current camera view mode.
 
+**data.CurrentLanguageCode**
+
+Returns the current user interface language code (For use in adding translated messages if desired)
+
 **PluginManager.NetPlugin.PlaySound**
 
 This function has had a further optional parameter added- *CarIndex*
