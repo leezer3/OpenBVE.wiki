@@ -84,6 +84,21 @@ Returns a signed number representing the distance traveled by the selected car.
 *Note:*
 The odometer will reset if a car travels more than 10m in a single frame. This should only occur when jumping between stations.
 
+**Klaxon**
+
+Returns the currently playing horn (If any), as follows:
+
+**0** - No horns are playing.
+
+**1** - The primary horn is playing.
+
+**2** - The secondary horn is playing.
+
+**3** - The music horn is playing.
+
+*Note:*
+If multiple horns are playing, then the lowest index will be returned.
+
 ### Mathematical Functions
 
 **Random[Minimum,Maximum]**
