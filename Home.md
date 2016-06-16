@@ -25,7 +25,7 @@ Work on the 1.4.x.x series is underway at present, and whilst most features work
 
 ### Version 1.4.x.x
 
-* Complete port to OpenTK, including all previous features.
+* ~~Complete port to OpenTK, including all previous features.~~ **Complete**
 * Fully implement scripting classes.
 * Re-write documentation, and post on this wiki.
 
