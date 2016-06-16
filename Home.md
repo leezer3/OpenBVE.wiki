@@ -1,12 +1,22 @@
 # Changes and New Features
 
-New features for developers:
+## New features for developers:
+
+API and animation changes:
 
 https://github.com/leezer3/OpenBVE/wiki/Compatibility-Notes
 
-New features for users:
+Animated bogies:
+
+https://github.com/leezer3/OpenBVE/wiki/Animated-Bogies
+
+## New features for users:
 
 https://github.com/leezer3/OpenBVE/wiki/Players:-New-Functionality
+
+## Package Management
+
+https://github.com/leezer3/OpenBVE/wiki/Package-Management
 
 # Roadmap
 
