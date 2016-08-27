@@ -65,6 +65,8 @@ _Note: Formulae using these commands will not work with prior versions of OpenBV
 
 Translates an object following the path of Rail 0. The result of this function must be a distance in meters, which for which the object's position will be translated, respecting any curves or height changes of Rail 0.
 
+_Note:_ Any object positioning must be done via the **Position** command in your animated file, not via the routefile.
+
 ### Train Specific Variables:
 **CurveRadius[CarIndex]**
 
