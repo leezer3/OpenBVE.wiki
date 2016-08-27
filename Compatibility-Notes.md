@@ -55,6 +55,12 @@ https://github.com/leezer3/OpenBVE/wiki/Adding-Interface-Messages:-Code-Sample
 ## Animated Objects Changes:
 _Note: Formulae using these commands will not work with prior versions of OpenBVE, and will produce error messages._
 
+### New Functions:
+
+**TrackFollowerFunction**
+
+Translates an object following the path of Rail 0. The result of this function must be a distance in meters, which for which the object's position will be translated, respecting any curves or height changes of Rail 0.
+
 ### Train Specific Variables:
 **CurveRadius[CarIndex]**
 
