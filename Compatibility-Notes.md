@@ -17,6 +17,10 @@ This option allows route developers to use a custom speed in interface messages.
 
 **_ConversionFactor_** should represent the conversion factor between km/h and your custom unit of speed. For mph, this is **0.621371**
 
+**Cycle.Rail**
+
+A rail cycle works in a similar manner to that of a ground cycle, and will rotate the railtype on a block-by-block basis.
+
 ## Plugin Interface Changes:
 _Note: Plugins compiled for this version of OpenBVE will not work on prior versions of OpenBVE._
 
