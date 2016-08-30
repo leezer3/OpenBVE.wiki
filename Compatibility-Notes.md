@@ -130,6 +130,7 @@ This returns 0 if the camera is currently in a 2-D or 3-D cab, or 1 if in an ext
 **currentstate**
 
 Returns the current state of the object.
+
 _Note:_ Functions other than **StateFunction** are only processed if the the current state is zero or greater.
 
 ## Miscellaneous Changes:
