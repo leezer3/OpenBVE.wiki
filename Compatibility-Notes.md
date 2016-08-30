@@ -127,6 +127,11 @@ Returns a new random integer between Minimum and Maximum.
 
 This returns 0 if the camera is currently in a 2-D or 3-D cab, or 1 if in an exterior view.
 
+**currentstate**
+
+Returns the current state of the object.
+** Note: ** Functions other than **StateFunction** are only processed if the the current state is zero or greater.
+
 ## Miscellaneous Changes:
 The format of the controls.cfg file has changed. OpenBVE will detect this, and reset your controls assignments to default.
 
