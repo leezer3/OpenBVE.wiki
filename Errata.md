@@ -15,3 +15,10 @@ If collisions were set to enabled, and the initial position for a train (As set 
 
 _Notes:_
 This has been fixed by checking for collision with buffers at the initial station, and moving the Station.Stop so that the train is 1m clear if this is detected.
+
+
+### An invalid texture clip region would crash the BVE2 panel parser
+
+_Description:_
+Setting a horizontal clip region of 15 pixels on a texture which was only 10 pixels wide caused the legacy BVE2 panel.cfg parser to crash.
+This has been changed to return the width of the texture (_i.e._ 10 pixels) and to generate an error message.
