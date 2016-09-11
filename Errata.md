@@ -22,3 +22,9 @@ This has been fixed by checking for collision with buffers at the initial statio
 _Description:_
 Setting a horizontal clip region of 15 pixels on a texture which was only 10 pixels wide caused the legacy BVE2 panel.cfg parser to crash.
 This has been changed to return the width of the texture (_i.e._ 10 pixels) and to generate an error message.
+
+### Time values with precision greater than 1 second would not parse
+
+_Description:_
+Setting a time value with precision in the milliseconds would fail to parse, as the engine does not support times with a precision greater than 1 second.
+This has been changed to discard any precision greater than one second.
