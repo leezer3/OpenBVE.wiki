@@ -137,3 +137,12 @@ _Note:_ Functions other than **StateFunction** are only processed if the the cur
 The format of the controls.cfg file has changed. OpenBVE will detect this, and reset your controls assignments to default.
 
 Attempting to use a newer controls.cfg file with versions 1.4.3.0 and prior will cause OpenBVE to crash. (This is out of my control, sorry)
+
+## Panel2.cfg Additions:
+
+A **[Needle]** section will now take an additional parameter: __Backstop__ . If this parameter is set to __**1**__ or __**true**__ , then the needle's rotation will be backstopped at the minimum and maximum values.
+
+### The LinearGauge Section
+
+It is now possible to create a linear gauge, which uses texture shifting to move a needle horizontally or vertically.
+This behaves in the same manner as a **Needle** section (see the documentation), other than having an additional parameter of __**Width**__ , which sets the width of the needle, in order to avoid it wrapping around.
