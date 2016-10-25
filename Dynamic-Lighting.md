@@ -19,7 +19,8 @@ This requires one new command, **_Route.DynamicLight()_** , which should point t
         <LightDirection>0.223606797749979, 0.86602540378444, -0.447213595499958</LightDirection>
         <CabLighting>255</CabLighting>
   </Brightness>
-</openBVE>```
+</openBVE>
+```
 
 As you can hopefully see, the XML file consists of a series of sections.
 Each of these defines the world lighting conditions at a specified point in time:
