@@ -10,6 +10,10 @@ Animated bogies:
 
 https://github.com/leezer3/OpenBVE/wiki/Animated-Bogies
 
+Dynamic Lighting Model:
+
+https://github.com/leezer3/OpenBVE/wiki/Dynamic-Lighting
+
 ## New features for users:
 
 https://github.com/leezer3/OpenBVE/wiki/Players:-New-Functionality
