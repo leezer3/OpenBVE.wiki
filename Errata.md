@@ -33,4 +33,7 @@ This has been changed to discard any precision greater than one second.
 
 _Description:_
 openBVE uses a track follower to calculate when to introduce objects to the renderer.
-Animated objects where being introduced incorrectly based solely upon the position of this track follower, as opposed to adding the appropriate offset for the free-camera position.
+When in free camera mode, animated objects where being introduced incorrectly based solely upon the position of this track follower, as opposed to adding the appropriate offset for the free-camera position.
+
+_Notes:_
+This changes the behavior of the free camera to be consistent with that of the other camera modes.
