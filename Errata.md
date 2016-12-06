@@ -28,3 +28,9 @@ This has been changed to return the width of the texture (_i.e._ 10 pixels) and 
 _Description:_
 Setting a time value with precision in the milliseconds would fail to parse, as the engine does not support times with a precision greater than 1 second.
 This has been changed to discard any precision greater than one second.
+
+### Animated objects not introduced properly when using the free camera
+
+_Description:_
+openBVE uses a track follower to calculate when to introduce objects to the renderer.
+Animated objects where being introduced incorrectly based solely upon the position of this track follower, as opposed to adding the appropriate offset for the free-camera position.
