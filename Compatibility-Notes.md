@@ -138,6 +138,17 @@ The format of the controls.cfg file has changed. OpenBVE will detect this, and r
 
 Attempting to use a newer controls.cfg file with versions 1.4.3.0 and prior will cause OpenBVE to crash. (This is out of my control, sorry)
 
+The colon has been added as a valid separator character for time-based variables.
+This allows an .animated file to refer to a time directly, e.g.
+
+```
+[Object]
+states = xsara.b3d, null.b3d
+position = 0,0,0
+StateFunction = if[time > 10:01, 1,0]
+```
+
+
 ## Panel2.cfg Additions:
 
 A **[Needle]** section will now take an additional parameter: __Backstop__ . If this parameter is set to __**1**__ or __**true**__ , then the needle's rotation will be backstopped at the minimum and maximum values.
