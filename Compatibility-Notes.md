@@ -157,3 +157,12 @@ A **[Needle]** section will now take an additional parameter: __Backstop__ . If 
 
 It is now possible to create a linear gauge, which uses texture shifting to move a needle horizontally or vertically.
 This behaves in the same manner as a **Needle** section (see the documentation), other than having an additional parameter of __**Width**__ , which sets the width of the needle, in order to avoid it wrapping around.
+
+## B3D / CSV Object Changes:
+
+The parameter __WrapMode__ (B3d) / __SetWrapMode__ (CSV) is now supported to control the openGL wrap mode a texture uses.
+Valid values are as follows:
+* _RepeatRepeat_
+* _ClampRepeat_
+* _RepeatClamp_
+* _ClampClamp_
