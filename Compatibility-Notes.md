@@ -17,6 +17,10 @@ This option allows route developers to use a custom speed in interface messages.
 
 **_ConversionFactor_** should represent the conversion factor between km/h and your custom unit of speed. For mph, this is **0.621371**
 
+**Route.StartTime(_Time_)**
+
+Sets the time at which the simulation will start, independent of the time set at the first station. (Useful for creating late running scenarios)
+
 **Cycle.Rail**
 
 A rail cycle works in a similar manner to that of a ground cycle, and will rotate the railtype on a block-by-block basis.
