@@ -37,3 +37,9 @@ When in free camera mode, animated objects where being introduced incorrectly ba
 
 _Notes:_
 This changes the behavior of the free camera to be consistent with that of the other camera modes.
+
+### Rotation damping should not be applied when changing between external and the cabview, or on first load
+
+_Description:_
+Animated objects and panel configuration files allow rotation to be 'damped'.
+This was incorrectly being applied when switching between the cab and an external view, and on the first frame of the simulation, and producing visual anomalies such as clock hands spinning into place upon start.
