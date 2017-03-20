@@ -43,3 +43,16 @@ This changes the behavior of the free camera to be consistent with that of the o
 _Description:_
 Animated objects and panel configuration files allow rotation to be 'damped'.
 This was incorrectly being applied when switching between the cab and an external view, and on the first frame of the simulation, and producing visual anomalies such as clock hands spinning into place upon start.
+
+### Horn Behavior
+
+_Description:_
+Prior builds of BVE4 and openBVE have somewhat inconsistent behavior when holding down a horn key.
+* When holding down a horn key in BVE2, BVE4 and prior versions of openBVE, the sound triggers repeatedly and overlaps.
+* The original openBVE developer documentation states that the Primary and Secondary horns should play once, and the music horn should loop whilst the key is held down.
+* Depending on the timing of when the music horn key was released, the sound would either stop or loop until the key was pressed again.
+
+_Changes in behaviour:_
+* Three-part sounds have been introduced for all horns (Start, loop and end) If either a start or end and a loop sound is defined, all horns will loop.
+* Primary and secondary horns without three part sounds defined (legacy) will play **once**
+* The music horn currently plays looped only whilst the key is held down. (_Note_: Subject to discussion & change)
