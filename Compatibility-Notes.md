@@ -157,6 +157,22 @@ StateFunction = if[time > 10:01, 1,0]
 
 A **[Needle]** section will now take an additional parameter: __Backstop__ . If this parameter is set to __**1**__ or __**true**__ , then the needle's rotation will be backstopped at the minimum and maximum values.
 
+A **[Needle]** section with a subject of _hour_ , _min_ or _sec_ will now take an additional parameter: __Smoothed__ . If this parameter is set to __**1**__ or __**true**__ , then the needle's rotation will be smooth, as opposed to stepped at each second, minute and hour interval.
+
+### New Subjects:
+
+The following new subjects are available:
+
+
+__Klaxon__ - Returns the index of the lowest currently playing horn/ klaxon.
+
+__PrimaryKlaxon__ - Returns 1 if the primary klaxon is currently playing, 0 otherwise.
+
+__SecondaryKlaxon__ - Returns 1 if the secondary klaxon is currently playing, 0 otherwise.
+
+__MusicKlaxon__ - Returns 1 if the music klaxon is currently playing, 0 otherwise.
+ 
+
 ### The LinearGauge Section
 
 It is now possible to create a linear gauge, which uses texture shifting to move a needle horizontally or vertically.
