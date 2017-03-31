@@ -55,4 +55,4 @@ Prior builds of BVE4 and openBVE have somewhat inconsistent behavior when holdin
 _Changes in behaviour:_
 * Three-part sounds have been introduced for all horns (Start, loop and end) If either a start or end and a loop sound is defined, all horns will loop.
 * Primary and secondary horns without three part sounds defined (legacy) will play **once**
-* The music horn currently plays looped only whilst the key is held down. (_Note_: Subject to discussion & change)
+* The music horn loop will start on the first keypress, and stop upon the second keypress.
