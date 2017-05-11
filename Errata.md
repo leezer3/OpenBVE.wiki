@@ -56,3 +56,11 @@ _Changes in behaviour:_
 * Three-part sounds have been introduced for all horns (Start, loop and end) If either a start or end and a loop sound is defined, all horns will loop.
 * Primary and secondary horns without three part sounds defined (legacy) will play **once**
 * The music horn loop will start on the first keypress, and stop upon the second keypress.
+
+### Inconsistent Behavior of Fog Placed At Position 0
+
+_Description:_
+As it is not possible to build routes with negative track position values, it should be assumed that any fog starting at position zero should be that applied initially, rather than any interpolation being applied from position 0 onwards.
+
+_Changes in Behavior:_
+Any fog set at an absolute position of 0 is now assumed to be present before the start of the route, rather than the interpolation effects starting at position 0.
