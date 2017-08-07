@@ -64,3 +64,12 @@ As it is not possible to build routes with negative track position values, it sh
 
 _Changes in Behavior:_
 Any fog set at an absolute position of 0 is now assumed to be present before the start of the route, rather than the interpolation effects starting at position 0.
+
+
+### Default Plugin ATS Sounds
+
+_Description:_
+Using the default (no) plugin always overwrote any sound paths defined in the __[ATS]__ section of the sound.cfg file with the default ats.wav etc.
+
+_Changes in Behavior:_
+The default ATS sounds are loaded first, and then may be overwritten by sound.cfg entries.
