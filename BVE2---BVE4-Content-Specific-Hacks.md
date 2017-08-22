@@ -3,6 +3,11 @@ This page describes the hacks which are applied to specific BVE2 / BVE4 content,
 These may be disabled by unchecking 'Enable hacks for buggy content' on the second page of options if you are experiencing difficulties which you believe may be related.
 (If disabling this option helps, please file a bug!)
 
+Routefile developers are encouraged to __specifically__ disable hacks, by setting the following in the options section, and fixing any resultant errors:
+```
+Options.EnableBveTsHacks 0
+```
+
 ## BVE4 Trams from Martin Finken
 The values supplied in the Panel2.cfg with these trains produces a broken initial panel zoom.
 This is detected, and the zoom reset to something sensible.
