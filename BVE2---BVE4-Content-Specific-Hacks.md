@@ -24,3 +24,9 @@ Comments in these routes are being mis-interpreted as pitch values for objects.
 (Note: BVE2 did not support pitch for objects at all)
 
 Pitch for all objects in these routefiles is reset to zero.
+
+## RW Format Routes: Missing Closing Brackets
+If a command was missing the closing bracket (e.g. `@rail(6,2,@rail(7,6)` ) , the rest of the line would generally be ignored, until the bracket was closed.
+BVE2 on the other hand simply closes the bracket internally and ignores this error entirely.
+
+If hacks are enabled, a missing single level closing bracket will be ignored. Multiple levels of missing brackets will still be errored as per before.
