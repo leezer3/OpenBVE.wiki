@@ -73,3 +73,15 @@ Using the default (no) plugin always overwrote any sound paths defined in the __
 
 _Changes in Behavior:_
 The default ATS sounds are loaded first, and then may be overwritten by sound.cfg entries.
+
+### Behavior of Wall / Dike when set to both sides with a missing object present
+
+_Description:_
+When a Wall or Dike was set to be present on both sides of the track (e.g. a Direction value of **0** ), this would be ignored if either of the Left or Right objects were not present.
+This behaviour is confusing and inconsistent with BVE.
+
+_Changes in Behavior:_
+When an Wall or Dike is declared in this manner, a specific error message highlighting the missing Left / Right object will be generated.
+The other, present object will now be displayed.
+
+In a small number of cases, this could potentially cause unexpected objects to appear in routes coded solely using openBVE as a reference. If this is the case, and the route author is no-longer contactable, please open a bug so that this can be special-cased.
