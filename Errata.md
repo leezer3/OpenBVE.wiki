@@ -85,3 +85,12 @@ When an Wall or Dike is declared in this manner, a specific error message highli
 The other, present object will now be displayed.
 
 In a small number of cases, this could potentially cause unexpected objects to appear in routes coded solely using openBVE as a reference. If this is the case, and the route author is no-longer contactable, please open a bug so that this can be special-cased.
+
+### .Rail and .RailEnd commands with an index of zero
+
+_Description:_
+It was possible to call the .Rail and .RailEnd commands with a index of zero. As the position of Rail0 is used as a fixed reference for the game-word to be built around, neither of these should be possible to call.
+
+_Changes in Behavior:_
+Using either of these commands with an index of zero will now produce an error message.
+If you have been using the .Rail command to change the RailType for Rail0, this should be changed to the .RailType command.
