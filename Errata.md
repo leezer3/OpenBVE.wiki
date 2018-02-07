@@ -94,3 +94,14 @@ It was possible to call the .Rail and .RailEnd commands with a index of zero. As
 _Changes in Behavior:_
 Using either of these commands with an index of zero will now produce an error message.
 If you have been using the .Rail command to change the RailType for Rail0, this should be changed to the .RailType command.
+
+### L & R now accepted as valid Wall / Dike directions
+
+_Description:_
+openBVE previously rejected **L** and **R** as invalid directions for Walls and Dikes.
+These commands were valid in BVE1 & BVE2 only, and BVE4 ignored any command using them.
+As openBVE maps an invalid wall / dike direction to 0 (e.g. both sides of the track), this led to the objects appearing on both sides of the track.
+
+_Changes in Behaviour:_
+**L** and **R** are now accepted as (undocumented) available directions.
+On affected routes, walls should now appear on the correct sides, as opposed to on both sides of the track.
