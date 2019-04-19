@@ -105,3 +105,21 @@ As openBVE maps an invalid wall / dike direction to 0 (e.g. both sides of the tr
 _Changes in Behaviour:_
 **L** and **R** are now accepted as (undocumented) available directions.
 On affected routes, walls should now appear on the correct sides, as opposed to on both sides of the track.
+
+### A FreeObject must contain a minimum of two arguments
+
+_Description:_
+It was previously possible to do the following:
+```
+2000, .freeobj
+```
+This placed FreeObject 0 on Rail 0 at track position 2000.
+Similarly, the following also worked:
+```
+2000, .freeobj 1
+```
+This placed Freeobject 0 on the rail specified by the first argument at track position 2000.
+
+_Changes in Behaviour:_
+FreeObjects must be placed with both the desired Rail and the ObjectIndex you wish to place declared. 
+This matches the behaviour of BVE2 / BVE4, and is considerably more logical.
