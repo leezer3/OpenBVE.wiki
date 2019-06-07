@@ -1,6 +1,6 @@
 This page describes the available options in the openBVE menu.
 
-###Interpolation
+### Interpolation
 * Mode: Selects the mode of interpolation to be used, in order from worst to best.
 * Level of anisotropic filtering: Selects the level of anisotropic filtering to be applied to the final game image. Note: This will be replaced by the maximum level your system supports, if lower.
 * Transparency: Selects how transparencies will appear when rendered in-game, from worst to best.
