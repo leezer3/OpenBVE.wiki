@@ -123,3 +123,24 @@ This placed Freeobject 0 on the rail specified by the first argument at track po
 _Changes in Behaviour:_
 FreeObjects must be placed with both the desired Rail and the ObjectIndex you wish to place declared. 
 This matches the behaviour of BVE2 / BVE4, and is considerably more logical.
+
+### Lighting behaviour with the same texture defined for both daytime and nighttime
+
+_Description:_
+With the old (openGL 1.2) renderer, a polygon with the same (identical) texture defined twice for both daytime and nighttime was rendered without ambient lighting- e.g.
+```
+[MeshBuilder]
+Vertex -1,0,0
+Vertex -1,1,0
+Vertex 1,1,0
+Vertex 1,0,0
+Face 0,1,1,2
+
+[Texture]
+Load texture.png, texture.png
+Coordinates 0,0,0
+Coordinates 1,1,0
+Coordinates 2,1,1
+Coordinates 3,0,1
+```
+With the new renderer active, ambient lighting will be applied.
