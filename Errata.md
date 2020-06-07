@@ -127,7 +127,7 @@ This matches the behaviour of BVE2 / BVE4, and is considerably more logical.
 ### Lighting behaviour with the same texture defined for both daytime and nighttime
 
 _Description:_
-With the old (openGL 1.2) renderer, a polygon with the same (identical) texture defined twice for both daytime and nighttime was rendered without ambient lighting- e.g.
+With the old (openGL 1.2) renderer, a polygon with both a daytime and a nighttime texture defined was rendered without ambient lighting- e.g.
 ```
 [MeshBuilder]
 Vertex -1,0,0
@@ -144,3 +144,5 @@ Coordinates 2,1,1
 Coordinates 3,0,1
 ```
 With the new renderer active, ambient lighting will be applied.
+
+**NOTE:** If BVETSHacks are active, this behaviour will be preserved.
