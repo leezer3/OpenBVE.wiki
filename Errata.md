@@ -146,3 +146,20 @@ Coordinates 3,0,1
 With the new renderer active, ambient lighting will be applied.
 
 **NOTE:** If BVETSHacks are active, this behaviour will be preserved.
+If you wish to produce approximately the same effect, please set the material to emit pure white, e.g:
+```
+[MeshBuilder]
+Vertex -1,0,0
+Vertex -1,1,0
+Vertex 1,1,0
+Vertex 1,0,0
+Face 0,1,1,2
+EmissiveColor 255,255,255
+
+[Texture]
+Load texture.png
+Coordinates 0,0,0
+Coordinates 1,1,0
+Coordinates 2,1,1
+Coordinates 3,0,1
+```
