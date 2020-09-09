@@ -124,7 +124,7 @@ _Changes in Behaviour:_
 FreeObjects must be placed with both the desired Rail and the ObjectIndex you wish to place declared. 
 This matches the behaviour of BVE2 / BVE4, and is considerably more logical.
 
-### Lighting behaviour with the same texture defined for both daytime and nighttime
+### Lighting behaviour with a defined daytime and nighttime texture
 
 _Description:_
 With the old (openGL 1.2) renderer, a polygon with both a daytime and a nighttime texture defined was rendered without ambient lighting- e.g.
