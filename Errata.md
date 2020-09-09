@@ -163,3 +163,6 @@ Coordinates 1,1,0
 Coordinates 2,1,1
 Coordinates 3,0,1
 ```
+
+A third-party tool is also available to batch apply this 'fix' to all existing objects:
+https://www.zbx1425.tk/nautilus/daynightfix.html
