@@ -166,3 +166,5 @@ Coordinates 3,0,1
 
 A third-party tool is also available to batch apply this 'fix' to all existing objects:
 https://www.zbx1425.tk/nautilus/daynightfix.html
+See also the commments in the following issue:
+https://github.com/leezer3/OpenBVE/issues/480#issuecomment-626623040
