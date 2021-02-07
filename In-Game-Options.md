@@ -23,10 +23,11 @@ This page describes the available options in the openBVE menu.
 * Toppling: Enables or disables the toppling of trains, for example by taking a curve at high-speed.
 * Collisions: If this option is disabled, trains will pass through one-another, rather than colliding.
 * Derailments: Enables or disables derailments caused by the above.
+* Enable loading sway: If this option is enabled, the train will sway on boarding
 * Enable black box: The game will produce a black-box log for each run, which may be reviewed for details of power and brake applications etc.
 
 ### Advanced options
 * Load in advance: This option loads all textures used by a route into memory upon initial loading. May not be used in conjunction with 'Unload unused textures'
 * Unload unused textures: This option unloads a texture ~20s after it is last accessed by the renderer, and should only be enabled if you experience crashes with an OutOfMemoryException message.
-* Disable OpenGL display lists: This option disables the use of OpenGL display lists, which are used to increase the performance of the renderer.
+* Enable the new render: This option will enable the new OpenGL 3.0 render, which are usually faster.
 * Accelerated time factor: This option allows you to select the factor which will be applied when enabling time acceleration. (e.g. With an acceleration factor of 5, one 'real' minute will equal five in-game minutes)
