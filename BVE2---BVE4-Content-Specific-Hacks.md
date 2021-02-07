@@ -35,3 +35,8 @@ If a command was missing the closing bracket (e.g. `@rail(6,2,@rail(7,6)` ) , th
 BVE2 on the other hand simply closes the bracket internally and ignores this error entirely.
 
 If hacks are enabled, a missing single level closing bracket will be ignored. Multiple levels of missing brackets will still be errored as per before.
+
+## Same day and night time texture
+Alot of OpenBVE/BVE content make use of setting the same day and night texture to make the face emissive.  
+This has been patched in v1.7.1.0, enabling hacks will bring back the emissive behavior.  
+However this is no longer endorsed, and newer content should use SetEmissiveColor for an emissive source.
