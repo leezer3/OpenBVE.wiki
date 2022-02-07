@@ -178,4 +178,4 @@ Unfortunately, the corresponding variable positions in **train.dat** were subseq
 Care should therefore be taken when manually editing the **train.dat** file, which now functions as follows, dependant on the version string:
 1. **BVE1220** and **BVE2000** versions - Parameters 5 and 6 in the _#DELAY_ section control the ElectricBrake delay settings.
 2. **OPENBVE17250** and below versions - Parameters 5 and 6 in the  _#DELAY_ section control the LocoBrake delay settings.
-3. **OPENBVE18230** and below versions - Parameters 5 and 6 in the  _#DELAY_ section control the ElectricBrake delay settings. Parameters 7 and 8 in the _#DELAY_ section control the LocoBrake delay settings.
+3. **OPENBVE18230** and above versions - Parameters 5 and 6 in the  _#DELAY_ section control the ElectricBrake delay settings. Parameters 7 and 8 in the _#DELAY_ section control the LocoBrake delay settings.
