@@ -169,3 +169,13 @@ https://www.zbx1425.cn/nautilus/daynightfix.html
 
 See also the commments in the following issue:
 https://github.com/leezer3/OpenBVE/issues/480#issuecomment-626623040
+
+### Electric Brake Delay
+
+OpenBVE prior to 1.8.2.3 did not implement the ElectricBrake delay variables.
+Unfortunately, the corresponding variable positions in **train.dat** were subsequently used to implement the delay for the LocoBrake feature.
+
+Care should therefore be taken when manually editing the **train.dat** file, which now functions as follows, dependant on the version string:
+1. **BVE1220** and **BVE2000** versions - Parameters 5 and 6 in the _#DELAY_ section control the ElectricBrake delay settings.
+2. **OPENBVE17250** and below versions - Parameters 5 and 6 in the  _#DELAY_ section control the LocoBrake delay settings.
+3. **OPENBVE18230** and below versions - Parameters 5 and 6 in the  _#DELAY_ section control the ElectricBrake delay settings. Parameters 7 and 8 in the _#DELAY_ section control the LocoBrake delay settings.
