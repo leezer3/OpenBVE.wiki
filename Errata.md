@@ -179,3 +179,18 @@ Care should therefore be taken when manually editing the **train.dat** file, whi
 1. **BVE1220** and **BVE2000** versions - Parameters 5 and 6 in the _#DELAY_ section control the ElectricBrake delay settings.
 2. **OPENBVE17250** and below versions - Parameters 5 and 6 in the  _#DELAY_ section control the LocoBrake delay settings.
 3. **OPENBVE18230** and above versions - Parameters 5 and 6 in the  _#DELAY_ section control the ElectricBrake delay settings. Parameters 7 and 8 in the _#DELAY_ section control the LocoBrake delay settings.
+
+### Station Stop Selection
+
+Previously, a stop set to AllCars would override a stop containing the specific number of cars in a train.
+If no matching stop was found, the first stop with a greater number of cars was used, no matter if there was a better (closer) candidate further on.
+
+_Changes in behaviour:_
+1. If the number of cars is found, this should now be used wherever the stop point is located.
+2. If the number of cars is **not** found:
+    - When an all-car stop is present, this will be used unconditionally, wherever it is located.
+    - If an all-car stop is not present, the stop list will be searched to find the closest number of cars **above** that of the player train. This stop point will be used,
+
+_Notes:_
+In a small number of cases, this could possibly cause developer placed stop point hint objects (signs, marks on the track etc.) to be inconsistant with the on-screen stop point overlay.
+The on-screen overlay should be used in this case.
