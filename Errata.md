@@ -194,3 +194,14 @@ _Changes in behaviour:_
 _Notes:_
 In a small number of cases, this could possibly cause developer placed stop point hint objects (signs, marks on the track etc.) to be inconsistant with the on-screen stop point overlay.
 The on-screen overlay should be used in this case.
+
+### Flange / Run Loop & Restart Behaviour
+Previously, when the flange or run sounds changed, the original sound was stopped. When the sound was next called, playback restarted from the beginning.
+With longer sound samples, this may produce unwanted behaviour.
+
+_Changes in behaviour:_
+The loop for run and flange sounds is now paused when the sound changes.
+When the sound restarts, it does so from the previous playback position.
+
+_Notes:_
+This now matches the behaviour of BVE4 / BVE5.
