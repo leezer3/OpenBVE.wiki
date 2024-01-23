@@ -1,6 +1,6 @@
 ### Animated Bogies
 
-openBVE now supports correctly animated bogies, without the need to resort to previous car based physics hacks.
+OpenBVE now supports correctly animated bogies, without the need to resort to previous car based physics hacks.
 
 These must be defined in the extensions.cfg as follows:
 ```
