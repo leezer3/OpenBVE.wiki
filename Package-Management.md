@@ -1,12 +1,12 @@
 ### Package Management
 
-openBVE now supports the creation and installation of 'packages'
+OpenBVE now supports the creation and installation of **packages**
 
-These allow developers to conveniently package a route or train into a package, which contains all necesary files.
+These allow developers to conveniently package a route or train into a package, which contains all necessary files for your content to work, and for users to be able to install these packages easily.
 
-A package also supports the use of dependancies and reccomendations.
+A package also supports the use of dependencies and recommendations.
 
-Please see the **Package Management** tab in openBVE.
+Please see the **Package Management** tab in OpenBVE for more details.
 
 ## Technical Details
 
@@ -16,7 +16,7 @@ package.xml
 package.png
 ```
 
-# The package.xml file
+## The package.xml file
 
 First, a sample package.xml file:
 ```xml
@@ -50,7 +50,7 @@ Description - A string containing the package description.
 PackageVersion - A string parsable into a System.Version
 ```
 
-A package node may also contain the root nodes **Dependancies** and **Reccomendations**
+A package node may also contain the root nodes **Dependencies** and **Recommendations**
 
 These must contain a list of packages (As per above), however in this case, the **PackageVersion** node must be replaced with the following two nodes:
 ```
