@@ -1,6 +1,6 @@
 ### Dynamic Lighting
 
-openBVE now supports a basic dynamic lighting model, depending on the time of day.
+OpenBVE now supports a basic dynamic lighting model, depending on the time of day.
 This requires one new command, **_Route.DynamicLight()_** , which should point to a DynamicLighting XML file, such as the example below:
 ```XML
 <?xml version="1.0" encoding="utf-8"?>
