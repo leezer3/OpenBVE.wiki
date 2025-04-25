@@ -205,3 +205,8 @@ When the sound restarts, it does so from the previous playback position.
 
 _Notes:_
 This now matches the behaviour of BVE4 / BVE5.
+
+### Negative Speed Limits
+Previously, a negative value encountered in a speed limit would set the limit to unlimited, with no error reported.
+
+This has been changed to retain the previous limit, and add an error message to the log.
