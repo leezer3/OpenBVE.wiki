@@ -220,6 +220,8 @@ The behaviour of **RouteLimit** has therefore been changed to return -1 when no 
 
 ### Behaviour of brakes at very low speeds
 Previously, below 0.01km/h brake deceleration was clamped to that provided by gravity.
+
 This however failed to take into account the case where the train was on level track, and the brakes were applied at a very low speed (~0.05km/h)
 In this case, our original deceleration might take us to just below the 0.01km/h figure, and the brakes are no longer effective, leaving the train fractionally moving.
+
 This has been changed to *only* perform this deceleration clamping when the track is not level, and should have no practical effect on existing content.
