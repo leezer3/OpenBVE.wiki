@@ -225,3 +225,13 @@ This however failed to take into account the case where the train was on level t
 In this case, our original deceleration might take us to just below the 0.01km/h figure, and the brakes are no longer effective, leaving the train fractionally moving.
 
 This has been changed to *only* perform this deceleration clamping when the track is not level, and should have no practical effect on existing content.
+
+### Fog Distance
+The OpenBVE documentation previously stated the following:
+```
+For the fog calculations, the background image is assumed to be at 600 meters distance from the camera, regardless of the actual viewing distance.
+```
+Due to a bug, this behaviour did not actually work as intended, and the background image was always assumed to be at the viewing distance from the camera.
+
+As using a fixed, non-controllable distance is undesirable, the existing behavior has been retained, and a new option has been added to Dynamic Backgrounds:
+**FogDistance**
