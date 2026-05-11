@@ -235,3 +235,9 @@ Due to a bug, this behaviour did not actually work as intended, and the backgrou
 
 As using a fixed, non-controllable distance is undesirable, the existing behavior has been retained, and a new option has been added to Dynamic Backgrounds:
 **FogDistance**
+
+### Panel.cfg Transparency
+In trains using a **Panel.cfg** file, the transparent area of the main panel image is applied as a mask across any other elements present.
+
+This behaviour was not implemented in versions of OpenBVE below v1.13.0.0
+It has been added, but is only active when Hacks are enabled.
