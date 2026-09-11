@@ -254,4 +254,5 @@ Changes have been made as follows:
 * When hacks are active (on by default), any content on a line after a semi-colon is discarded.
 * If hacks are not active, any content in an expression after a semi-colon is discarded.
 
-This change may significantly affect a large number of routefiles. As the RW format is essentially undocumented in OpenBVE, and specifically stated as not recommended in the documentation, this should hopefully not affect any content written for OpenBVE.
+This change may significantly affect a large number of routefiles. As the RW format is essentially undocumented in OpenBVE, and was specifically stated as not recommended in the documentation, this should hopefully not affect any content written for OpenBVE.
+The not recommended note has also been removed from the documentation.
