@@ -245,7 +245,7 @@ It has been added, but is only active when Hacks are enabled.
 ### RW Format
 Version 1.14.1.0 makes a potentially significant change to the handling of the RW file format.
 
-This format was native to BVE1 / BVE2, and not supported by BVE4. When it was originally implemented in OpenBVE, the semi-colon character was assumed to be a valid argument separator for this format. 
+This format was native to BVE1 / BVE2, and not supported by BVE4. When it was originally implemented in OpenBVE, the semi-colon character was assumed to be a valid argument separator in addition to the comma for this format. 
 
 However, testing in BVE2 shows that the semi-colon character is actually treated as a comment separator, discarding any content on a line after this.
 
