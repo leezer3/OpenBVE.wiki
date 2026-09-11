@@ -241,3 +241,17 @@ In trains using a **Panel.cfg** file, the transparent area of the main panel ima
 
 This behaviour was not implemented in versions of OpenBVE below v1.13.0.0
 It has been added, but is only active when Hacks are enabled.
+
+### RW Format
+Version 1.14.1.0 makes a potentially significant change to the handling of the RW file format.
+
+This format was native to BVE1 / BVE2, and not supported by BVE4. When it was originally implemented in OpenBVE, the semi-colon character was assumed to be a valid argument separator for this format. 
+
+However, testing in BVE2 shows that the semi-colon character is actually treated as a comment separator, discarding any content on a line after this.
+
+Changes have been made as follows:
+* The semi-colon is no longer treated as an argument separator.
+* When hacks are active (on by default), any content on a line after a semi-colon is discarded.
+* If hacks are not active, any content in an expression after a semi-colon is discarded.
+
+This change may significantly affect a large number of routefiles. As the RW format is essentially undocumented in OpenBVE, and specifically stated as not recommended in the documentation, this should hopefully not affect any content written for OpenBVE.
