@@ -256,3 +256,20 @@ Changes have been made as follows:
 
 This change may significantly affect a large number of routefiles. As the RW format is essentially undocumented in OpenBVE, and was specifically stated as not recommended in the documentation, this should hopefully not affect any content written for OpenBVE.
 The not recommended note has also been removed from the documentation.
+
+### Car Frontal Area Calculation
+Version 1.14.1.1 makes a small change in the calculation of car frontal areas.
+
+The documentation originally stated that the calculation was as follows:
+```
+0.6 * WidthOfACar * HeightOfACar
+```
+
+However, this was only true for cars using the default width and height values.
+
+For cars using non-default width and height values, the calculation was actually:
+```
+0.65 * WidthOfACar * HeightOfACar
+```
+
+This has been standardised to use second calculation in all cases, and will have the practical effect of a ~10% increase in wind-resistance for the case where width and / or height is not set in the train.dat
